@@ -1,0 +1,45 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries
+*.test
+
+# Output of the go coverage tool
+*.out
+coverage/
+
+# Build artifacts
+bin/
+build/
+dist/
+
+# Go workspace and vendor
+vendor/
+
+# Logs
+*.log
+
+# Environment / secrets
+.env
+app.env
+app.env.local
+*.env.local
+!app.env.example
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Docker / misc
+docker-data/
+
+
